@@ -1,0 +1,109 @@
+.bg-dark {
+    background-color: #212529!important;
+    padding: 20px;
+}
+.bg-dark .header-cart{
+    color: white;
+    font-size: 31px;
+    font-weight: 800;
+}
+
+.tabel-cart{
+    width: 100%;
+}
+.tabel-cart tr{
+    border-top: 1px solid;
+    border-bottom: 1px solid;
+    padding: 5px;
+}
+
+.tabel-cart .produk{
+    width: 204px;
+}
+
+.item-menu .product-order{
+    width: 100%;
+    height: 72%;
+    display: flex;
+    flex-direction: column;
+    padding: 4px;
+}
+.product-order img{
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+}
+.product-order .nama-menu-tabel{
+    font-size: 12px;
+    padding-top: 5px;
+    font-weight: 800;
+}
+
+.item-menu .harga{
+    text-align: start;
+    font-size: 15px;
+}
+.item-menu .qty{
+    text-align: center;
+    font-size: 15px;
+}
+.item-menu .subtotal{
+    text-align: center;
+    font-size: 15px;
+}
+.item-menu .hapus{
+    cursor: pointer;
+    width: 16px;
+    margin-top: -19px;
+}
+.item-menu .hapus img{
+    width: 100%;
+    height: 100%;
+}
+tbody, td, tfoot, th, thead, tr {
+    border-color: inherit;
+    border-style: solid;
+    border-width: 0;
+    padding: 5px;
+}
+
+.card-subtot{
+    border: 1px solid;
+    border-radius: 12px;
+    margin: 22px 0;
+    padding: 14px;
+}
+
+.card-subtot .card-isi{
+
+}
+.card-subtot .card-isi .total-order .subtotal{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.card-subtot .card-isi .total-order .btn-dark-order{
+    width: 100%;
+    background: black;
+    color: white;
+}
+.taxs {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.taxs p.nama-tax, .rate-tax {
+    margin-bottom: 0;
+    color: grey;
+}
+p.option, .variasi, .catatan {
+    font-size: 12px;
+    color: grey;
+    margin-bottom: 2px;
+}
+p.no-table.nominal-tax {
+    font-size: 14px;
+    color: grey;
+    margin-bottom: 0;
+}

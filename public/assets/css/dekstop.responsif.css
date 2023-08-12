@@ -1,0 +1,425 @@
+@media screen and (min-width:681px) and (max-width:768px ){
+* about home */
+.border-header {
+    position: relative;
+    width: 8%;
+    border-top: 7px solid;
+}
+.bst-text-tittel {
+    width: 339px;
+    line-height: 1;
+    padding-top: 5px;
+    margin-bottom: 0;
+}
+.border-header .bst-text-tittel p {
+    font-size: 54px;
+    font-weight: 700;
+}
+.isi-about {
+    margin-top: 30px;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 36px;
+}
+ .banner-vip {
+        display: flex;
+        position: relative;
+        flex-direction: column;
+        background-position: center;
+        background-size: cover;
+        max-width: 100%;
+        height: 603px;
+        padding-top: 155px;
+        padding-left: 52px;
+	gap: 0;
+
+    }
+    .banner-vip .judul-vip-room {
+        color: white;
+        border-top: 5px solid;
+        width: 45px;
+    }
+    .banner-vip .judul-vip-room {
+        color: white;
+        border-top: 5px solid;
+        width: 45px;
+    }
+    .banner-vip .judul-vip-room p {
+        width: 408px;
+        font-size: 60px;
+        font-weight: 600;
+    }
+    .banner-vip .des-room {
+        width: 346px;
+        color: white;
+        font-size: 18px;
+    }
+
+/* halaman about */
+    .ps .card-bg-about {
+        width: 589px;
+        height: 235px;
+        margin-top: -153px;
+    }
+    .ps .card-bg-about .border-card .isi-about {
+        font-size: 21px;
+        width: 100%;
+        margin-top: 0;
+        font-weight: 0;
+        line-height: 31px;
+    }
+    .col-md-6.logo-about {
+        text-align: center;
+    }
+
+    .show.slick-slide {
+        display: block;
+        width: 100%;
+        height: 383px;
+    }
+    .item-slick .list-img {
+        width: 122px;
+        height: auto;
+    }
+    .row-service {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        position: relative;
+        width: 100%;
+        row-gap: 20px;
+        padding-top: 70px;
+    }
+    .row-service .service-card {
+        display: block;
+        position: relative;
+        width: 207px;
+        height: 219px;
+    }
+    .dsc-service {
+        display: block;
+        position: relative;
+        top: -110px;
+        padding-left: 6px;
+        width: 174px;
+        border-left: 7px solid white;
+        margin-left: 24px;
+        color: white;
+    }
+    .dsc-service .judul-service {
+        font-weight: 700;
+        font-size: 13px;
+        margin-bottom: 0;
+    }
+    .dsc-service p.isi-service {
+        font-size: 13px;
+    }
+ /*  halamna menu */
+    .hero-text {
+        display: block;
+        position: relative;
+        align-content: center;
+        justify-items: unset;
+        text-align: unset;
+        width: 231px;
+        height: 515px;
+        margin-top: -273px;
+        transform:translate(0,0) ;
+   -webkit-transform:translate(0,0) ;
+   -moz-transform:translate(0,0) ;
+   -ms-transform:translate(0,0) ;
+   -o-transform:translate(0,0) ;
+    }
+    .text-header {
+        display: flex;
+        border-left: 5px solid white;
+        border-top: none;
+        padding-left: 0px;
+        width: 49px;
+        height: auto;
+        padding-left: 22px;
+        align-items: center;
+    }
+    .txt-banner {
+        font-weight: 700;
+        color: #fff;
+        font-size: 50px;
+        line-height: 1;
+        letter-spacing: 7px;
+        padding-top: 8px;
+        width: 359px;
+    }
+
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        margin: 0px 0px;
+    }
+    .menu .card-menu {
+        width: 170px;
+        height: 309px;
+        padding: 10px;
+        margin-bottom: 0px;
+        background: #fff;
+    }
+    .menu .card-menu  .product-menu {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+    .product-menu .img-menu {
+        /* object-fit: cover; */
+        width: 152px;
+        height: 156px;
+    }
+ /* detail menu */
+    .col-md-6.image-center {
+        text-align: center;
+    }
+    .img-detail {
+        display: block;
+        position: relative;
+        width: 481px;
+        height: 400px;
+        margin-bottom: 35px;
+        filter: drop-shadow(5px 4px 9px rgba(0, 0, 0, 0.20));
+    }
+/* vip room */
+    /* banner vip */
+    .img-banner-vip {
+        height: 777px;
+        width: 100%;
+
+    }
+    .img-banner-vip .hero-text {
+        display: block;
+        position: relative;
+        align-content: center;
+        justify-items: unset;
+        text-align: unset;
+        width: 372px;
+        height: 515px;
+        margin-top: 338px;
+        transform: translate(0,0);
+        -webkit-transform: translate(0,0);
+        -moz-transform: translate(0,0);
+        -ms-transform: translate(0,0);
+        -o-transform: translate(0,0);
+    }
+
+    .left33 {
+        left: unset;
+    }
+
+    .img-banner-vip .hero-text .text-header {
+        display: flex;
+        border-left: none;
+        border-top: none;
+        padding-left: 0px;
+        width: 528px;
+        height: auto;
+        padding-left: 0px;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .img-banner-vip .hero-text .text-header  .txt-banner {
+        font-weight: 700;
+        color: #fff;
+        font-size: 67px;
+        line-height: 1;
+        letter-spacing: 7px;
+        padding-top: 7px;
+        width: 100%;
+    }
+    .img-banner-vip .hero-text .text-header  .txt-banner:before {
+        content: "";
+        background: white;
+        display: flex;
+        width: 55px;
+        height: 7px;
+        border-radius: 10px;
+        position: relative;
+        margin-left: 67px;
+        margin-bottom: 10px;
+    }
+
+    .des-banner {
+        display: block;
+        position: relative;
+        margin-top: -244px;
+        width: 162px;
+        color: white;
+        font-size: 19px;
+    }
+
+    .vip-room {
+        display: flex;
+        position: relative;
+        width: 100%;
+        column-gap: 10px;
+    }
+    .card-room {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        width: 250px;
+        height: 391px;
+    }
+    .card-room .img-room {
+        width: 250px;
+        height: 440px;
+    }
+    .isi-card-room {
+        display: block;
+        position: relative;
+        top: -502px;
+        padding: 0 1px 1px 22px;
+        width: 221px;
+        color: white;
+    }
+    .border-thint {
+        border-top: 3px solid white;
+        width: 30px;
+    }
+    .card-title-room {
+        width: 270px;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 5px;
+        padding-top: 10px;
+    }
+    .card-text-room {
+        font-weight: 100;
+        font-size: 12px;
+    }
+    .btn-card-room {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+/* detail room */
+    .img-banner-room {
+        height: 777px;
+        width: 100%;
+
+    }
+    .img-banner-room .hero-text {
+        display: block;
+        position: relative;
+        align-content: center;
+        justify-items: unset;
+        text-align: unset;
+        width: 372px;
+        height: 515px;
+        margin-top: -420px;
+        transform: translate(0,0);
+        -webkit-transform: translate(0,0);
+        -moz-transform: translate(0,0);
+        -ms-transform: translate(0,0);
+        -o-transform: translate(0,0);
+    }
+
+    .left33 {
+        left: unset;
+    }
+
+    .img-banner-room .hero-text .text-header {
+        display: flex;
+        border-left: none;
+        border-top: none;
+        padding-left: 0px;
+        width: 528px;
+        height: auto;
+        padding-left: 0px;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .img-banner-room .hero-text .text-header  .txt-banner {
+        font-weight: 700;
+        color: #fff;
+        font-size: 67px;
+        line-height: 1;
+        letter-spacing: 7px;
+        padding-top: 7px;
+        width: 100%;
+    }
+    .img-banner-room .hero-text .text-header  .txt-banner:before {
+        content: "";
+        background: white;
+        display: flex;
+        width: 55px;
+        height: 7px;
+        border-radius: 10px;
+        position: relative;
+        margin-left: 16px;
+        margin-bottom: 10px;
+    }
+
+ /* dashboard user  */
+    .header-dashboard {
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+        width: 100%;
+        padding-top: 82px;
+    }
+    .header-dashboard .image-bg {
+        width: 100%;
+        height: 235px;
+    }
+
+    .header-dashboard .profile {
+        margin-top: -208px;
+        /* text-align: center; */
+        padding: 10px;
+        width: 57%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: white;
+    }
+    .header-dashboard .profile .img-profile {
+        width: 25%;
+        height: 47%;
+    }
+    .page-content {
+        padding: 55px 46px;
+    }
+
+/* halaman login*/
+    .card-auth {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        width: 100%;
+        border-radius: 15px;
+        background-color: black;
+    }
+    .card-auth .image-card {
+        width: 517px;
+        height: 384px;
+    }
+
+    .card-auth .image-card img {
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+        border-radius: 10px;
+    }
+    .form-auth {
+        padding: 54px;
+    }
+ /* footer */
+    .bottom-footer {
+        text-align: center;
+        padding: 9px 10px;
+        width: 635px;
+        display: inline-block;
+    }
+}
